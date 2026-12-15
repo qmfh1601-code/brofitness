@@ -27,3 +27,7 @@ img/런닝사진완성*
 
 # 파이썬 캐시
 __pycache__/
+
+# node 의존성 (발행 스크립트 전용 — 커밋 금지)
+node_modules/
+**/node_modules/
